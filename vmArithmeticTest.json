@@ -160,9 +160,6 @@
                 "code" : "0x6000600001600057",
                 "nonce" : "0",
                 "storage" : {
-                    "0x" : [
-                        "0x"
-                    ]
                 }
             }
         },
@@ -205,9 +202,6 @@
                 "code" : "0x7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff600101600057",
                 "nonce" : "0",
                 "storage" : {
-                    "0x" : [
-                        "0x"
-                    ]
                 }
             }
         },
@@ -295,9 +289,6 @@
                 "code" : "0x6018601704600057",
                 "nonce" : "0",
                 "storage" : {
-                    "0x" : [
-                        "0x"
-                    ]
                 }
             }
         },
@@ -340,9 +331,6 @@
                 "code" : "0x6018600004600057",
                 "nonce" : "0",
                 "storage" : {
-                    "0x" : [
-                        "0x"
-                    ]
                 }
             }
         },
@@ -430,9 +418,6 @@
                 "code" : "0x6000600204600057",
                 "nonce" : "0",
                 "storage" : {
-                    "0x" : [
-                        "0x"
-                    ]
                 }
             }
         },
@@ -475,9 +460,6 @@
                 "code" : "0x600360000360056000030e600057",
                 "nonce" : "0",
                 "storage" : {
-                    "0x" : [
-                        "0x"
-                    ]
                 }
             }
         },
@@ -745,9 +727,6 @@
                 "code" : "0x637fffffff600008600057",
                 "nonce" : "0",
                 "storage" : {
-                    "0x" : [
-                        "0x"
-                    ]
                 }
             }
         },
@@ -925,9 +904,6 @@
                 "code" : "0x610101600208600057",
                 "nonce" : "0",
                 "storage" : {
-                    "0x" : [
-                        "0x"
-                    ]
                 }
             }
         },
@@ -1015,9 +991,6 @@
                 "code" : "0x600260000360000b600057",
                 "nonce" : "0",
                 "storage" : {
-                    "0x" : [
-                        "0x"
-                    ]
                 }
             }
         },
@@ -1105,9 +1078,6 @@
                 "code" : "0x7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff60000b600057",
                 "nonce" : "0",
                 "storage" : {
-                    "0x" : [
-                        "0x"
-                    ]
                 }
             }
         },
@@ -1150,9 +1120,6 @@
                 "code" : "0x600060026000030a600057",
                 "nonce" : "0",
                 "storage" : {
-                    "0x" : [
-                        "0x"
-                    ]
                 }
             }
         },
@@ -1240,9 +1207,6 @@
                 "code" : "0x60007fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff0a600057",
                 "nonce" : "0",
                 "storage" : {
-                    "0x" : [
-                        "0x"
-                    ]
                 }
             }
         },
@@ -1420,9 +1384,6 @@
                 "code" : "0x7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff600006600057",
                 "nonce" : "0",
                 "storage" : {
-                    "0x" : [
-                        "0x"
-                    ]
                 }
             }
         },
@@ -1465,9 +1426,6 @@
                 "code" : "0x6000600306600057",
                 "nonce" : "0",
                 "storage" : {
-                    "0x" : [
-                        "0x"
-                    ]
                 }
             }
         },
@@ -1645,9 +1603,6 @@
                 "code" : "0x6017600002600057",
                 "nonce" : "0",
                 "storage" : {
-                    "0x" : [
-                        "0x"
-                    ]
                 }
             }
         },
@@ -1735,9 +1690,6 @@
                 "code" : "0x600009600057",
                 "nonce" : "0",
                 "storage" : {
-                    "0x" : [
-                        "0x"
-                    ]
                 }
             }
         },
@@ -1960,9 +1912,6 @@
                 "code" : "0x600060000309600057",
                 "nonce" : "0",
                 "storage" : {
-                    "0x" : [
-                        "0x"
-                    ]
                 }
             }
         },
@@ -2005,9 +1954,6 @@
                 "code" : "0x7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff0f600057",
                 "nonce" : "0",
                 "storage" : {
-                    "0x" : [
-                        "0x"
-                    ]
                 }
             }
         },
@@ -2185,9 +2131,6 @@
                 "code" : "0x6004600003600260000305600057",
                 "nonce" : "0",
                 "storage" : {
-                    "0x" : [
-                        "0x"
-                    ]
                 }
             }
         },
@@ -2275,9 +2218,6 @@
                 "code" : "0x6000600003600360000305600057",
                 "nonce" : "0",
                 "storage" : {
-                    "0x" : [
-                        "0x"
-                    ]
                 }
             }
         },
@@ -2320,9 +2260,6 @@
                 "code" : "0x60007fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff60000305600057",
                 "nonce" : "0",
                 "storage" : {
-                    "0x" : [
-                        "0x"
-                    ]
                 }
             }
         },
@@ -2365,9 +2302,6 @@
                 "code" : "0x600060026000030d600057",
                 "nonce" : "0",
                 "storage" : {
-                    "0x" : [
-                        "0x"
-                    ]
                 }
             }
         },
@@ -2455,9 +2389,6 @@
                 "code" : "0x60007fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff0d600057",
                 "nonce" : "0",
                 "storage" : {
-                    "0x" : [
-                        "0x"
-                    ]
                 }
             }
         },
@@ -2545,9 +2476,6 @@
                 "code" : "0x600360000360056000030d600057",
                 "nonce" : "0",
                 "storage" : {
-                    "0x" : [
-                        "0x"
-                    ]
                 }
             }
         },
@@ -2635,9 +2563,6 @@
                 "code" : "0x600260000360000c600057",
                 "nonce" : "0",
                 "storage" : {
-                    "0x" : [
-                        "0x"
-                    ]
                 }
             }
         },
@@ -2725,9 +2650,6 @@
                 "code" : "0x7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff60000c600057",
                 "nonce" : "0",
                 "storage" : {
-                    "0x" : [
-                        "0x"
-                    ]
                 }
             }
         },
@@ -2950,9 +2872,6 @@
                 "code" : "0x7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff600260000307600057",
                 "nonce" : "0",
                 "storage" : {
-                    "0x" : [
-                        "0x"
-                    ]
                 }
             }
         },
@@ -2995,9 +2914,6 @@
                 "code" : "0x6000600260000307600057",
                 "nonce" : "0",
                 "storage" : {
-                    "0x" : [
-                        "0x"
-                    ]
                 }
             }
         },
